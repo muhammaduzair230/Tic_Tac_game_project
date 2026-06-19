@@ -1,2 +1,19 @@
-# Tic_Tac_game_project
-Tic Tac Toe - A clean, modern, and fully responsive Tic Tac Toe game built with HTML, CSS &amp; JavaScript. Play against a friend in 2-player mode or challenge a smart AI opponent. Features smooth animations, win detection, score tracking, and mobile support. Play now and test your skills! 🎮
+# 🎮 Tic Tac Toe - Android
+
+A modern and fun Tic Tac Toe Android application built with **Java** in **Android Studio**.
+
+Play against a friend in **2-Player** mode or challenge
+
+---
+
+## ✨ Features
+
+- ✅ Two Game Modes: **Player vs Player** (Local)
+- ✅ Smart AI using **Minimax Algorithm** (very difficult to beat)
+- ✅ Clean and modern Material Design UI
+- ✅ Real-time win detection with highlighted winning line
+- ✅ Score tracking (Wins, Losses, Draws)
+- ✅ Responsive design for all screen sizes
+- ✅ Smooth animations and sound effects (optional)
+- ✅ Reset game and New Game options
+- ✅ Built with **Java** and **Android Studio**
